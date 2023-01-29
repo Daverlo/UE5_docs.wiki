@@ -1,6 +1,11 @@
 Animation notifies can be classified in two ways:
-- By the type of notify: Skeleton Notifies, AnimNotify Objects and Animation Montage Notifies.
-- By the length: Instant notifies, active only in one frame, and extended notifies (State Notifies) which are active during several frames.
+- By the type of notify:
+  - Skeleton Notifies
+  - AnimNotify Objects 
+  - Animation Montage Notifies.
+- By the length:
+  - Instant notifies, active only in one frame
+  - Extended notifies (State Notifies), which are active during several frames.
 
 ## Skeleton Notifies
 
